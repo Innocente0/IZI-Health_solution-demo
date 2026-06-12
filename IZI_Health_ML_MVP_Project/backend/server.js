@@ -1,0 +1,14 @@
+const express = require('express');
+const cors = require('cors');
+const facilities = require('./routes/facilities');
+const chatbot = require('./routes/chatbot');
+const healthLogs = require('./routes/healthLogs');
+const app = express();
+app.use(cors());
+app.use(express.json());
+app.get('/', (req,res)=>res.json({name:'IZI Health API', status:'running'}));
+app.use('/api/facilities', facilities);
+app.use('/api/chatbot', chatbot);
+app.use('/api/health-logs', healthLogs);
+const PORT = process.env.PORT || 5000;
+app.listen(PORT, ()=> console.log(`IZI Health API running on port ${PORT}`));

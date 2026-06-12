@@ -1,0 +1,11 @@
+facility_id,name,type,district,sector,services,specialists,insurance,phone,latitude,longitude
+1,King Faisal Hospital,Referral Hospital,Gasabo,Kacyiru,"General medicine; emergency; cardiology; diabetes care; laboratory","General Practitioner; Cardiologist; Endocrinologist; Internal Medicine",RSSB;Private,+250000000001,-1.9437,30.0946
+2,CHUK,Teaching Hospital,Nyarugenge,Nyarugenge,"Emergency; internal medicine; surgery; pediatrics; laboratory","General Practitioner; Internal Medicine; Surgeon; Pediatrician",RSSB;MMI;Private,+250000000002,-1.9578,30.0619
+3,Rwanda Military Hospital,Referral Hospital,Kicukiro,Kanombe,"Emergency; cardiology; internal medicine; imaging; laboratory","General Practitioner; Cardiologist; Internal Medicine",MMI;RSSB;Private,+250000000003,-1.9672,30.1350
+4,Kibagabaga Hospital,District Hospital,Gasabo,Kibagabaga,"General consultation; maternity; laboratory; NCD clinic","General Practitioner; Nurse; Midwife; Internal Medicine",RSSB;Private,+250000000004,-1.9186,30.1142
+5,Masaka Hospital,District Hospital,Kicukiro,Masaka,"General medicine; maternity; emergency; laboratory","General Practitioner; Nurse; Midwife",RSSB;Private,+250000000005,-2.0051,30.2033
+6,Muhima Hospital,District Hospital,Nyarugenge,Muhima,"Maternity; pediatrics; general consultation; laboratory","General Practitioner; Pediatrician; Midwife",RSSB;Private,+250000000006,-1.9368,30.0542
+7,Kacyiru Hospital,District Hospital,Gasabo,Kacyiru,"General consultation; NCD clinic; laboratory; pharmacy","General Practitioner; Nurse; Internal Medicine",RSSB;Private,+250000000007,-1.9442,30.0917
+8,Remera Health Center,Health Center,Gasabo,Remera,"General consultation; vaccination; NCD follow-up; pharmacy","General Practitioner; Nurse",RSSB,+250000000008,-1.9568,30.1094
+9,Gikondo Health Center,Health Center,Kicukiro,Gikondo,"General consultation; NCD follow-up; maternity; pharmacy","General Practitioner; Nurse; Midwife",RSSB,+250000000009,-1.9792,30.0820
+10,Nyamirambo Health Center,Health Center,Nyarugenge,Nyamirambo,"General consultation; vaccination; health education; pharmacy","General Practitioner; Nurse",RSSB,+250000000010,-1.9756,30.0440
